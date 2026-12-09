@@ -1,6 +1,7 @@
-# bboxy450-term-releases source attribution and reuse
+# bboxy450-singularity-releases source attribution and reuse
 
-Project: https://github.com/bboxy450/bboxy450-term-releases
+Project: https://github.com/bboxy450/bboxy450-singularity-releases
+Former source URL: https://github.com/bboxy450/bboxy450-term-releases
 
 ## bboxy450 Software License
 

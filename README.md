@@ -1,8 +1,8 @@
 <img src="bboxy.png" width="120" align="right" alt="bboxy450">
 
-# bboxy450-term releases
+# bboxy450-singularity releases
 
-Signed builds of **bboxy450-term**, the GPU terminal for running agent swarms.
+Signed builds of **bboxy450-singularity**, the GPU terminal for running agent swarms.
 
 ## Install
 
@@ -13,7 +13,7 @@ brew install --cask bboxy450-term
 xattr -dr com.apple.quarantine /Applications/bboxy450-term.app   # once: not yet notarized
 ```
 
-Or download `bboxy450-term-<version>-macos-arm64.zip` from [Releases](https://github.com/bboxy450/bboxy450-term-releases/releases).
+Download a signed macOS ZIP from [Releases](https://github.com/bboxy450/bboxy450-singularity-releases/releases). Existing releases retain their original filenames and bundle paths.
 
 ## Verify
 
